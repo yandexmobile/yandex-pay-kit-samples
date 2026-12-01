@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/yandexmobile/yandex-pay-ios.git",
       "state" : {
-        "revision" : "c6683bedd37a2d93e868b4bf19e7fff861dbece8",
-        "version" : "2.12.2"
+        "revision" : "d56e33c48399ec3e244ff54ada6107b2c68247d4",
+        "version" : "2.12.3"
       }
     }
   ],
