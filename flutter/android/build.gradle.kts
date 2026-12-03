@@ -2,6 +2,7 @@ allprojects {
     repositories {
         google()
         mavenCentral()
+        maven { url = uri("https://mobile.s3.yandex.net/") }
     }
 }
 
